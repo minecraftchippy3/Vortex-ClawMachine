@@ -12,6 +12,15 @@ It is intended to be used as a fun tiny claw machine that can fit on a desk. It 
 The Claw Machine uses an XY gantry design using 2 lead ball screws, inspired by 3D printers. The claw machine also includes a small prize chute that can handle prizes up to 6 cm wide. I first had this idea for a project a while ago, when I saw how cool the gantry design was in a claw machine at an arcade. I had the idea for a while until an event called HackClub Fallen occurred. I decided this would be the perfect opportunity to create the claw machine I wanted to build. 
 
 This small claw machine that can fit on your desk uses a wall power supply and uses stepper motors to control the main claw carriage. It also has a claw with 3 grabbers, which are all controlled by one linear actuator. 2 Nema stepper motors control the Gantry system, while the claw lowering mechanism is controlled by a regular DC motor.
+Here is a video of the claw in action:
+
+
+https://github.com/user-attachments/assets/36efd4d8-0b40-492d-836a-c47cac180f9d
+
+
+
+
+
 # PCB & Components
 For each Motor and Linear Actuator, I have a different designated motor driver. Each motor driver also uses a decoupling capacitator, and I am using a step down converter to change the voltage from the wall power source to a suitable 5 volts for controlling the esp32. It uses two rows of pin headers to allow for each component to get plugged in easily. The PCB design fits all of this into a small board that allows for easy connections to the components. A full list of all components is provided in the tutorial section.
 <img width="1157" height="810" alt="f" src="https://github.com/user-attachments/assets/92b84d93-af10-4fa3-864b-b2a720c998c7" />
