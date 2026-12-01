@@ -2,7 +2,7 @@ Part Name,Qty,Each,Total,Link,Notes
 28BYJ 48 26 Stepper Motor,1,$9.60,$9.60,https://www.digikey.com/en/products/detail/mikroelektronika/MIKROE-1530/5724295,(5V DC)
 Nema 11 Motor,1,$24.15,$24.15,https://www.amazon.com/dp/B00PNEPMM4?lv=shuf&channelId=500&plpRedirect=mhFallback,
 Nema 17 Motor,1,$12.63,$9.13,https://www.omc-stepperonline.com/nema-17-bipolar-45ncm-64oz-in-2a-42x42x40mm-4-wires-w-1m-cable-connector-17hs16-2004s1,
-Large 60mm Red Button,1,$5.95,$5.95,https://www.adafruit.com/product/1190,
+Large 60mm Red Button,1,$5.95,$5.95,https://www.adafruit.com/product/1190
 Large Joystick 4 Way,1,$14.95,$14.95,https://www.adafruit.com/product/480?gad_source=1&gad_campaignid=23986111167&gbraid=0AAAAADx9JvQHbNqVdRnI6w3SD4ywJC3vP&gclid=Cj0KCQiA8OrXBhDEARIsAECtlx4MhwmlTX1qqECXJ3mVLqtOPXtPTE6ONWEzEqRIOJnlkKrZDhRN6YkaAmAiEALw_wcB,
 ESP 32 32E devkit,1,$10.99,$10,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-DEVKITC-32E/12091810
 TMC2209,2,$15.44,$30.88,https://www.digikey.com/en/products/detail/analog-devices-inc-maxim-integrated/TMC2209SILENTSTEPSTICK/10232488,Make sure they are silentstepstick
